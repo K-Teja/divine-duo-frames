@@ -624,6 +624,9 @@
   @media (max-width: 1080px) { .films-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 760px) { .films-grid { grid-template-columns: 1fr; } }  .portrait-stamp, .stamp, .portrait svg { display: none !important; }
   .portrait > div:not(.portrait-frame), .portrait > span { display: none !important; }
+  @media (max-width: 900px) {
+    .head-cta .pill { display: none !important; }
+  }
 </style>
 </head>
 <body>
@@ -675,7 +678,6 @@
     </nav>
 
     <div class="head-cta">
-      <span class="status"><i></i>Booking 2026–27</span>
       <a href="#contact" class="pill">Get a Quote <span class="arr">✦</span></a>
       <button class="burger" id="burger" aria-label="Menu">☰</button>
     </div>
@@ -1365,6 +1367,8 @@
 </script>
 </body>
 </html>
+
+
 
 
 
