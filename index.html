@@ -1041,6 +1041,10 @@
 <div class="toast" id="toast">Thank you! Your date enquiry is ready ✦</div>
 
 <script>
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  window.scrollTo(0, 0);
 (() => {
   const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
   const STUDIO_WHATSAPP = '918328649925'; // Replace with your studio WhatsApp number
@@ -1353,6 +1357,10 @@
 })();
 </script>
 <script>
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  window.scrollTo(0, 0);
   (() => {
     const heroSlides = document.querySelectorAll('.hero-bg img');
     if (heroSlides.length > 1) {
@@ -1367,6 +1375,7 @@
 </script>
 </body>
 </html>
+
 
 
 
