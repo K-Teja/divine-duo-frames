@@ -1166,7 +1166,7 @@
     const STORIES = [
     {
       title: 'Sneha x Mallesh',
-      cat: 'Weddings',
+      cat: 'Pre Weddings',
       photos: [
         { url: 'images/sneha-mallesh/1.jpg' },
         { url: 'images/sneha-mallesh/2.jpg' },
@@ -1217,7 +1217,7 @@
         <span class="frame-count">${st.photos.length} Photos</span>
         <img src="${st.photos[0].url}" alt="${st.title}" loading="lazy" />
       </div>
-      <div class="info"><div><h3>${st.title}</h3><span class="cat">${st.cat}</span></div></div>
+      <div class="info"><div><h3>${st.title}</h3><span class="cat">${st.cat.replace(/s$/i, '')}</span></div></div>
     </article>`).join('');
   const cats = [...new Set(STORIES.map(st => st.cat))];
   $('#storyFilters').innerHTML = '<button type="button" class="s-filter active" data-cat="all">All</button>' +
@@ -1367,6 +1367,9 @@
 </script>
 </body>
 </html>
+
+
+
 
 
 
