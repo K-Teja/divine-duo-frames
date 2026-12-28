@@ -646,16 +646,16 @@
 <div class="loader" id="loader">
   <div class="pl-deck">
     <!-- 6 photos around: change the src links to your own -->
-    <div class="l-card"><img src="images/p1.jpg" alt="" /></div>
-    <div class="l-card"><img src="images/p2.jpg" alt="" /></div>
-    <div class="l-card"><img src="images/p3.jpg" alt="" /></div>
-    <div class="l-card"><img src="images/p4.jpg" alt="" /></div>
-    <div class="l-card"><img src="images/p5.jpg" alt="" /></div>
-    <div class="l-card"><img src="images/p6.jpg" alt="" /></div>
+    <div class="l-card"><img src="images/p1.webp" alt="" /></div>
+    <div class="l-card"><img src="images/p2.webp" alt="" /></div>
+    <div class="l-card"><img src="images/p3.webp" alt="" /></div>
+    <div class="l-card"><img src="images/p4.webp" alt="" /></div>
+    <div class="l-card"><img src="images/p5.webp" alt="" /></div>
+    <div class="l-card"><img src="images/p6.webp" alt="" /></div>
     <!-- centre photo (your best one), flips to the logo -->
     <div class="pl-hero">
       <div class="pl-flip">
-        <div class="pl-face"><img src="images/p7.jpg" alt="" /></div>
+        <div class="pl-face"><img src="images/p7.webp" alt="" /></div>
         <div class="pl-face pl-logo"><img src="images/logo.png" alt="Divine Duo Frames" /></div>
       </div>
     </div>
@@ -1071,7 +1071,7 @@
       setTimeout(finish, 2450);
     };
     Promise.all(imgs.map(i => i.complete ? 1 : new Promise(r => { i.addEventListener('load', r); i.addEventListener('error', r); }))).then(go);
-    setTimeout(go, 150);
+    setTimeout(go, 1200);
 
     loader.addEventListener('click', () => { loader.classList.remove('wait'); loader.classList.add('skip'); finish(); });
   })();
@@ -1375,6 +1375,9 @@
 </script>
 </body>
 </html>
+
+
+
 
 
 
