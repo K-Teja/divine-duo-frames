@@ -1071,18 +1071,20 @@
       setTimeout(finish, 2450);
     };
     Promise.all(imgs.map(i => i.complete ? 1 : new Promise(r => { i.addEventListener('load', r); i.addEventListener('error', r); }))).then(go);
-    setTimeout(go, 1200);
+    setTimeout(go, 300);
 
     loader.addEventListener('click', () => { loader.classList.remove('wait'); loader.classList.add('skip'); finish(); });
   })();
 
   // 2. Rotating Hero Keyword
   const rot = $$('#rotator span'); let ri = 0;
-  setInterval(() => {
+  if (rot.length) {
+    setInterval(() => {
     rot[ri].classList.remove('on'); rot[ri].classList.add('out');
     const prev = rot[ri]; setTimeout(() => prev.classList.remove('out'), 900);
     ri = (ri + 1) % rot.length; rot[ri].classList.add('on');
-  }, 2400);
+    }, 2400);
+  }
 
   // 3. Custom Magnetic Follower Cursor
   const cur = $('#cursor'); let cx = innerWidth / 2, cy = innerHeight / 2, tx = cx, ty = cy;
@@ -1375,39 +1377,5 @@
 </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
